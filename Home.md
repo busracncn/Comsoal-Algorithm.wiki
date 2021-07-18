@@ -1,1 +1,3 @@
-![Flow Chart](<iframe src="https://onedrive.live.com/embed?cid=76185A970A183175&resid=76185A970A183175%212630&authkey=AGTlL0bR3Z6372g" width="98" height="120" frameborder="0" scrolling="no"></iframe>)![Flow Chart]
+
+# FLOW CHART OF ALGORITHM
+![Flow Chart](https://db3pap006files.storage.live.com/y4m9tcCJOmLRTjzWEtWM-3xxB_0I-f2QvhhFmuK2y5r2ocnUV8_XJzEPbwOe3irKrVGHoqSCycvBAm8OhhBr1n05wJ9yILQSK0F3j1Ep6kpYNrmGECRGlkODWFpaIAnUlKwYKayUZyAjKDoENT2UEJTjSDzYVopEIqRkbFStBaeaOn3X8r3WDTVsfqYLQ3-omvM?width=1712&height=1357&cropmode=none)
