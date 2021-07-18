@@ -1,2 +1,1 @@
-Welcome to the comsoal-algorithm wiki!
-![Flow Chart](https://1drv.ms/b/s!AnUxGAqXWhh2lEEumUAx83QhgTZq)
+![Flow Chart](<iframe src="https://onedrive.live.com/embed?cid=76185A970A183175&resid=76185A970A183175%212625&authkey=AO07OTX9e2O9HIY&em=2" width="476" height="288" frameborder="0" scrolling="no"></iframe>)
